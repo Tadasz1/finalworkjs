@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skelbiu.lt</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="section-wrapper header-content">
+        <div class="logo-area">
+          <img src="../img/logo.png" alt="logo" class="main-logo" />
+          <div class="slogan-box">
+            <span class="slogan">Lankomiausias skelbimų portalas</span>
+          </div>
+        </div>
+        <nav class="header-nav">
+          <a href="../index.html" class="add-ad-link">
+            <button class="back-btn">
+              <img src="../img/back.png" alt="back" class="btn-icon" />
+              <span>Grįžti į sąrašą</span>
+            </button>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="form-page-container">
+      <div class="section-wrapper">
+        <div class="form-card">
+          <h2>Skelbimo Kūrimas</h2>
+          <div class="form-group">
+            <label>Skelbimo pavadinimas</label>
+            <input type="text" placeholder="pvz. Kompiuteris" id="ad-title" />
+          </div>
+
+          <div class="form-group">
+            <label>Aprašymas</label>
+            <textarea
+              placeholder="Papasakokite plačiau apie prekę..."
+              id="ad-description"
+            ></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Kaina (€)</label>
+              <input
+                type="number"
+                placeholder="0.00"
+                id="ad-price"
+                min="0"
+                step="0.01"
+              />
+            </div>
+            <div class="form-group">
+              <label>Miestas</label>
+              <input
+                type="text"
+                placeholder="Įveskite savo miestą"
+                id="ad-city"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Nuotraukos nuoroda (URL)</label>
+            <input type="text" placeholder="https://..." id="ad-img" />
+          </div>
+
+          <button type="button" id="add-btn" class="add-ad-btn">
+            <img src="../img/add-ad.png" alt="add" class="btn-icon" />
+            <span>Įdėti skelbimą</span>
+          </button>
+          <p id="msg"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <footer class="main-footer">
+      <div class="footer-top-bar">
+        <div class="section-wrapper footer-top-inner">
+          <div class="footer-help">
+            <span class="help-text"
+              >Skelbiu.lt pagalba: <strong>+370 680 55000</strong></span
+            >
+            <span class="working-hours"
+              >Darbo laikas: I-V 08:20 - 17:00, VI 09:00 - 16:00, VII 09:00 -
+              15:00</span
+            >
+          </div>
+          <nav class="footer-legal-links">
+            <a href="#">D.U.K.</a>
+            <a href="#">Naudojimo taisyklės</a>
+            <a href="#">Privatumo politika</a>
+            <a href="#">Kontaktai</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer-bottom-links">
+        <div class="section-wrapper footer-grid">
+          <div class="footer-logo-brand">
+            <img src="../img/logo.png" alt="logo" width="120" />
+            <p>© 2003 - 2026 UAB „Diginet LTU“</p>
+          </div>
+          <div class="link-group">
+            <h4>Skelbimai</h4>
+            <a href="#">Skelbiu.lt</a>
+            <a href="#">Autoplius.lt</a>
+            <a href="#">Aruodas.lt</a>
+          </div>
+          <div class="link-group">
+            <h4>Darbas</h4>
+            <a href="#">CVbankas.lt</a>
+            <a href="#">Paslaugos.lt</a>
+          </div>
+          <div class="link-group">
+            <h4>Projektai</h4>
+            <a href="#">Kainos.lt</a>
+            <a href="#">Osta.ee</a>
+            <a href="#">KV.ee</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

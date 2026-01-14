@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skelbiu.lt</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="section-wrapper header-content">
+        <div class="logo-area">
+          <a href="../index.html">
+            <img src="../img/logo.png" alt="logo" class="main-logo" />
+          </a>
+          <div class="slogan-box">
+            <span class="slogan">Lankomiausias skelbimų portalas</span>
+          </div>
+        </div>
+        <nav class="header-nav">
+          <a href="../index.html" class="back-link-wrapper">
+            <button class="back-btn">
+              <img src="../img/back.png" alt="back" class="btn-icon" />
+              <span>Grįžti į sąrašą</span>
+            </button>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="ad-page-container">
+      <div class="section-wrapper">
+        <div id="ad" class="ad-view-container">
+          <p style="padding: 20px; text-align: center; color: #666">
+            Kraunama skelbimo informacija...
+          </p>
+        </div>
+
+        <div class="section-wrapper">
+          <p id="msg"></p>
+        </div>
+      </div>
+    </main>
+
+    <div id="delete-modal" class="modal-overlay">
+      <div class="modal-content">
+        <h3>Ar tikrai norite ištrinti?</h3>
+        <p>Šio veiksmo atšaukti nebus galima.</p>
+        <div class="modal-actions">
+          <button id="modal-cancel" class="btn-secondary">Atšaukti</button>
+          <button id="modal-confirm" class="btn-danger">Taip, ištrinti</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+
+    <footer class="main-footer">
+      <div class="footer-top-bar">
+        <div class="section-wrapper footer-top-inner">
+          <div class="footer-help">
+            <span class="help-text"
+              >Skelbiu.lt pagalba: <strong>+370 680 55000</strong></span
+            >
+            <span class="working-hours"
+              >Darbo laikas: I-V 08:20 - 17:00, VI 09:00 - 16:00, VII 09:00 -
+              15:00</span
+            >
+          </div>
+          <nav class="footer-legal-links">
+            <a href="#">D.U.K.</a>
+            <a href="#">Naudojimo taisyklės</a>
+            <a href="#">Privatumo politika</a>
+            <a href="#">Kontaktai</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer-bottom-links">
+        <div class="section-wrapper footer-grid">
+          <div class="footer-logo-brand">
+            <img src="../img/logo.png" alt="logo" width="120" />
+            <p>© 2003 - 2026 UAB „Diginet LTU“</p>
+          </div>
+          <div class="link-group">
+            <h4>Skelbimai</h4>
+            <a href="#">Skelbiu.lt</a>
+            <a href="#">Autoplius.lt</a>
+            <a href="#">Aruodas.lt</a>
+          </div>
+          <div class="link-group">
+            <h4>Darbas</h4>
+            <a href="#">CVbankas.lt</a>
+            <a href="#">Paslaugos.lt</a>
+          </div>
+          <div class="link-group">
+            <h4>Projektai</h4>
+            <a href="#">Kainos.lt</a>
+            <a href="#">Osta.ee</a>
+            <a href="#">KV.ee</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
